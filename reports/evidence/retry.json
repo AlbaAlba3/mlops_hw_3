@@ -1,0 +1,5877 @@
+{
+  "result": {
+    "resourceSpans": [
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "a4c9228d-8588-4224-ab36-af74696f1dca"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": [
+              {
+                "traceId": "e592609a6774980b1089b223bbb56ffd",
+                "spanId": "e12d45f0d4a877c9",
+                "parentSpanId": "51665dd97b492e59",
+                "flags": 256,
+                "name": "dialog.history",
+                "kind": 1,
+                "startTimeUnixNano": "1797604725695810127",
+                "endTimeUnixNano": "1797604725697247394",
+                "attributes": [
+                  {
+                    "key": "dialog.messages",
+                    "value": {
+                      "intValue": "0"
+                    }
+                  }
+                ],
+                "status": {}
+              },
+              {
+                "traceId": "e592609a6774980b1089b223bbb56ffd",
+                "spanId": "989eccfb85c35bc4",
+                "parentSpanId": "51665dd97b492e59",
+                "flags": 256,
+                "name": "memory.search",
+                "kind": 1,
+                "startTimeUnixNano": "1797604725697298513",
+                "endTimeUnixNano": "1797604725702584551",
+                "attributes": [
+                  {
+                    "key": "memory.found",
+                    "value": {
+                      "intValue": "0"
+                    }
+                  }
+                ],
+                "status": {}
+              },
+              {
+                "traceId": "e592609a6774980b1089b223bbb56ffd",
+                "spanId": "95a6acb5dcf29fd6",
+                "parentSpanId": "51665dd97b492e59",
+                "flags": 256,
+                "name": "llm.plan",
+                "kind": 1,
+                "startTimeUnixNano": "1797604725707130749",
+                "endTimeUnixNano": "1797604725909643038",
+                "attributes": [
+                  {
+                    "key": "error.type",
+                    "value": {
+                      "stringValue": "HTTPStatusError"
+                    }
+                  },
+                  {
+                    "key": "llm.attempt",
+                    "value": {
+                      "intValue": "1"
+                    }
+                  },
+                  {
+                    "key": "llm.call_seconds",
+                    "value": {
+                      "doubleValue": 0.002339727998332819
+                    }
+                  },
+                  {
+                    "key": "llm.cost_basis",
+                    "value": {
+                      "stringValue": "local model; no currency rate configured"
+                    }
+                  },
+                  {
+                    "key": "llm.http_status",
+                    "value": {
+                      "intValue": "503"
+                    }
+                  },
+                  {
+                    "key": "llm.max_output_tokens",
+                    "value": {
+                      "intValue": "1024"
+                    }
+                  },
+                  {
+                    "key": "llm.message_count",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  },
+                  {
+                    "key": "llm.model",
+                    "value": {
+                      "stringValue": "trace-fixture"
+                    }
+                  },
+                  {
+                    "key": "llm.profile",
+                    "value": {
+                      "stringValue": "baseline"
+                    }
+                  },
+                  {
+                    "key": "llm.prompt_revision",
+                    "value": {
+                      "stringValue": "support-2026-12-18-r5"
+                    }
+                  },
+                  {
+                    "key": "llm.queue_seconds",
+                    "value": {
+                      "doubleValue": 1.0179999662796035e-05
+                    }
+                  },
+                  {
+                    "key": "llm.retry",
+                    "value": {
+                      "boolValue": true
+                    }
+                  },
+                  {
+                    "key": "llm.usage_reported",
+                    "value": {
+                      "boolValue": false
+                    }
+                  }
+                ],
+                "status": {}
+              },
+              {
+                "traceId": "e592609a6774980b1089b223bbb56ffd",
+                "spanId": "944d2e25472108ea",
+                "parentSpanId": "51665dd97b492e59",
+                "flags": 256,
+                "name": "llm.plan",
+                "kind": 1,
+                "startTimeUnixNano": "1797604725909753702",
+                "endTimeUnixNano": "1797604725911688812",
+                "attributes": [
+                  {
+                    "key": "llm.attempt",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  },
+                  {
+                    "key": "llm.call_seconds",
+                    "value": {
+                      "doubleValue": 0.0018817679992935155
+                    }
+                  },
+                  {
+                    "key": "llm.completion_tokens",
+                    "value": {
+                      "intValue": "3"
+                    }
+                  },
+                  {
+                    "key": "llm.cost_basis",
+                    "value": {
+                      "stringValue": "local model; no currency rate configured"
+                    }
+                  },
+                  {
+                    "key": "llm.http_status",
+                    "value": {
+                      "intValue": "200"
+                    }
+                  },
+                  {
+                    "key": "llm.max_output_tokens",
+                    "value": {
+                      "intValue": "1024"
+                    }
+                  },
+                  {
+                    "key": "llm.message_count",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  },
+                  {
+                    "key": "llm.model",
+                    "value": {
+                      "stringValue": "trace-fixture"
+                    }
+                  },
+                  {
+                    "key": "llm.profile",
+                    "value": {
+                      "stringValue": "baseline"
+                    }
+                  },
+                  {
+                    "key": "llm.prompt_revision",
+                    "value": {
+                      "stringValue": "support-2026-12-18-r5"
+                    }
+                  },
+                  {
+                    "key": "llm.prompt_tokens",
+                    "value": {
+                      "intValue": "12"
+                    }
+                  },
+                  {
+                    "key": "llm.queue_seconds",
+                    "value": {
+                      "doubleValue": 1.583099947310984e-05
+                    }
+                  },
+                  {
+                    "key": "llm.usage_reported",
+                    "value": {
+                      "boolValue": true
+                    }
+                  }
+                ],
+                "status": {}
+              },
+              {
+                "traceId": "e592609a6774980b1089b223bbb56ffd",
+                "spanId": "1b175b97eef54b6f",
+                "parentSpanId": "51665dd97b492e59",
+                "flags": 256,
+                "name": "llm.stream",
+                "kind": 1,
+                "startTimeUnixNano": "1797604725915544306",
+                "endTimeUnixNano": "1797604725917054918",
+                "attributes": [
+                  {
+                    "key": "llm.attempt",
+                    "value": {
+                      "intValue": "1"
+                    }
+                  },
+                  {
+                    "key": "llm.call_seconds",
+                    "value": {
+                      "doubleValue": 0.0014929790013411548
+                    }
+                  },
+                  {
+                    "key": "llm.completion_tokens",
+                    "value": {
+                      "intValue": "3"
+                    }
+                  },
+                  {
+                    "key": "llm.cost_basis",
+                    "value": {
+                      "stringValue": "local model; no currency rate configured"
+                    }
+                  },
+                  {
+                    "key": "llm.first_delta_seconds",
+                    "value": {
+                      "doubleValue": 0.0011058700001740362
+                    }
+                  },
+                  {
+                    "key": "llm.http_status",
+                    "value": {
+                      "intValue": "200"
+                    }
+                  },
+                  {
+                    "key": "llm.max_output_tokens",
+                    "value": {
+                      "intValue": "1024"
+                    }
+                  },
+                  {
+                    "key": "llm.message_count",
+                    "value": {
+                      "intValue": "2"
+                    }
+                  },
+                  {
+                    "key": "llm.model",
+                    "value": {
+                      "stringValue": "trace-fixture"
+                    }
+                  },
+                  {
+                    "key": "llm.profile",
+                    "value": {
+                      "stringValue": "baseline"
+                    }
+                  },
+                  {
+                    "key": "llm.prompt_revision",
+                    "value": {
+                      "stringValue": "support-2026-12-18-r5"
+                    }
+                  },
+                  {
+                    "key": "llm.prompt_tokens",
+                    "value": {
+                      "intValue": "12"
+                    }
+                  },
+                  {
+                    "key": "llm.queue_seconds",
+                    "value": {
+                      "doubleValue": 5.640999006573111e-06
+                    }
+                  },
+                  {
+                    "key": "llm.usage_reported",
+                    "value": {
+                      "boolValue": true
+                    }
+                  }
+                ],
+                "status": {}
+              },
+              {
+                "traceId": "e592609a6774980b1089b223bbb56ffd",
+                "spanId": "a9c8b4b9a6a3e4d0",
+                "parentSpanId": "51665dd97b492e59",
+                "flags": 256,
+                "name": "dialog.persist",
+                "kind": 1,
+                "startTimeUnixNano": "1797604725917239766",
+                "endTimeUnixNano": "1797604725918465007",
+                "attributes": [
+                  {
+                    "key": "request_status",
+                    "value": {
+                      "stringValue": "completed"
+                    }
+                  }
+                ],
+                "status": {}
+              },
+              {
+                "traceId": "e592609a6774980b1089b223bbb56ffd",
+                "spanId": "51665dd97b492e59",
+                "flags": 256,
+                "name": "chat.stream",
+                "kind": 1,
+                "startTimeUnixNano": "1797604725695240484",
+                "endTimeUnixNano": "1797604725918723998",
+                "attributes": [
+                  {
+                    "key": "chat.elapsed_seconds",
+                    "value": {
+                      "doubleValue": 0.23356578099992475
+                    }
+                  },
+                  {
+                    "key": "chat.memory_versions",
+                    "value": {
+                      "arrayValue": {}
+                    }
+                  },
+                  {
+                    "key": "chat.model_calls",
+                    "value": {
+                      "intValue": "3"
+                    }
+                  },
+                  {
+                    "key": "chat.question_chars",
+                    "value": {
+                      "intValue": "48"
+                    }
+                  },
+                  {
+                    "key": "chat.retries",
+                    "value": {
+                      "intValue": "1"
+                    }
+                  },
+                  {
+                    "key": "chat.selected_chunks",
+                    "value": {
+                      "arrayValue": {}
+                    }
+                  },
+                  {
+                    "key": "chat.status",
+                    "value": {
+                      "stringValue": "completed"
+                    }
+                  },
+                  {
+                    "key": "chat.ttft_seconds",
+                    "value": {
+                      "doubleValue": 0.23152230699997745
+                    }
+                  },
+                  {
+                    "key": "chat.used_citations",
+                    "value": {
+                      "arrayValue": {}
+                    }
+                  },
+                  {
+                    "key": "nimbusdesk.profile",
+                    "value": {
+                      "stringValue": "baseline"
+                    }
+                  },
+                  {
+                    "key": "nimbusdesk.request_id",
+                    "value": {
+                      "stringValue": "9230ab03-649f-4904-ad7a-0e9c5990a98b"
+                    }
+                  }
+                ],
+                "status": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "60fc92d8-1592-4f43-8205-8154056baca6"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "7f486734-7593-4e02-a335-5f7625f39e1f"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "44a084a4-7774-467e-8d06-f267ffecf697"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "44a084a4-7774-467e-8d06-f267ffecf697"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "44a084a4-7774-467e-8d06-f267ffecf697"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "44a084a4-7774-467e-8d06-f267ffecf697"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "19316710-5402-4174-b421-2fed0ba46ce7"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "d5b34b70-7002-4ab6-ba2e-617490cbc47c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "e9acdec1-8fbd-4f8f-a556-316fae69de7c"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "9014e93f-3f1e-469b-b4d0-31852f4b4265"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "9014e93f-3f1e-469b-b4d0-31852f4b4265"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "f4b42985-a253-4591-ab7a-0712a0c895a9"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "31be9a60-14ac-48fa-b820-6400d84bfcbc"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "22b0563b-b72f-448d-a28f-46b2220c920d"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "22b0563b-b72f-448d-a28f-46b2220c920d"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "22b0563b-b72f-448d-a28f-46b2220c920d"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "22b0563b-b72f-448d-a28f-46b2220c920d"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "22b0563b-b72f-448d-a28f-46b2220c920d"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "627369c5-f143-47f9-b2c8-1fd1ffa6cf34"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "b264643e-6425-422f-9642-523097029ff3"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "b264643e-6425-422f-9642-523097029ff3"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      },
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "service.instance.id",
+              "value": {
+                "stringValue": "b264643e-6425-422f-9642-523097029ff3"
+              }
+            },
+            {
+              "key": "service.name",
+              "value": {
+                "stringValue": "nimbusdesk-agent"
+              }
+            },
+            {
+              "key": "telemetry.sdk.language",
+              "value": {
+                "stringValue": "python"
+              }
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "value": {
+                "stringValue": "opentelemetry"
+              }
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "value": {
+                "stringValue": "1.46.1"
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "name": "nimbusDeskService.agent.telemetry"
+            },
+            "spans": []
+          }
+        ]
+      }
+    ]
+  }
+}

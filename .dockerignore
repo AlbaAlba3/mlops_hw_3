@@ -1,0 +1,6 @@
+.git
+.env
+.idea
+**/__pycache__
+models
+qdrant_data

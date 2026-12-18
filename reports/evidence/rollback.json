@@ -1,0 +1,17 @@
+{
+  "dialog_id": "9f02f742-6df8-4f74-98e9-c91d673dd8bd",
+  "retained_turns": [
+    {
+      "config": "baseline",
+      "request_id": "5237c661-7a23-4a1d-8fd6-8159a763a770"
+    },
+    {
+      "config": "candidate",
+      "request_id": "e53cf612-67b5-410f-af7e-e9d823de6de0"
+    },
+    {
+      "config": "baseline",
+      "request_id": "52b5c600-9f5f-4678-b821-cae312b2d5b9"
+    }
+  ]
+}

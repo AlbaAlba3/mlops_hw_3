@@ -1,0 +1,28 @@
+{
+  "1": {
+    "scenarios": 12,
+    "automatic_pass": 12,
+    "retrieval_hit_numerator": 1,
+    "retrieval_hit_denominator": 1,
+    "k_per_search": 3,
+    "retrieval_access_or_version_errors": 0,
+    "model_calls": 7,
+    "retries": 0,
+    "prompt_tokens_reported": 6990,
+    "completion_tokens_reported": 1559,
+    "calls_with_token_usage": 7
+  },
+  "2": {
+    "scenarios": 12,
+    "automatic_pass": 12,
+    "retrieval_hit_numerator": 1,
+    "retrieval_hit_denominator": 1,
+    "k_per_search": 3,
+    "retrieval_access_or_version_errors": 0,
+    "model_calls": 7,
+    "retries": 0,
+    "prompt_tokens_reported": 6984,
+    "completion_tokens_reported": 1601,
+    "calls_with_token_usage": 7
+  }
+}

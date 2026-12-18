@@ -1,0 +1,53 @@
+[
+  {
+    "concurrency": 1,
+    "requests": 30,
+    "success_rate": 1.0,
+    "requests_per_second": 0.07258339245440426,
+    "ttft_samples": 30,
+    "ttft_p50": 11.089357600023504,
+    "ttft_p95": 18.092979799956083,
+    "elapsed_p50": 12.672709700011183,
+    "elapsed_p95": 20.322800199966878,
+    "http_429": 0,
+    "model_calls": 96,
+    "retries": 0,
+    "prompt_tokens_reported": 110636,
+    "completion_tokens_reported": 29258,
+    "calls_with_token_usage": 96
+  },
+  {
+    "concurrency": 4,
+    "requests": 30,
+    "success_rate": 1.0,
+    "requests_per_second": 0.07160363375476655,
+    "ttft_samples": 30,
+    "ttft_p50": 51.3791465999675,
+    "ttft_p95": 65.14483380003367,
+    "elapsed_p50": 52.5644318999839,
+    "elapsed_p95": 66.96119719999842,
+    "http_429": 0,
+    "model_calls": 92,
+    "retries": 0,
+    "prompt_tokens_reported": 106620,
+    "completion_tokens_reported": 29741,
+    "calls_with_token_usage": 92
+  },
+  {
+    "concurrency": 8,
+    "requests": 30,
+    "success_rate": 0.2,
+    "requests_per_second": 0.10994693461411606,
+    "ttft_samples": 6,
+    "ttft_p50": 56.766778699995484,
+    "ttft_p95": 82.2425901000388,
+    "elapsed_p50": 76.45639730000403,
+    "elapsed_p95": 90.01868010003818,
+    "http_429": 5,
+    "model_calls": 47,
+    "retries": 12,
+    "prompt_tokens_reported": 25001,
+    "completion_tokens_reported": 7816,
+    "calls_with_token_usage": 24
+  }
+]

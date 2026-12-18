@@ -1,0 +1,180 @@
+{
+  "rag": {
+    "request_id": "5237c661-7a23-4a1d-8fd6-8159a763a770",
+    "trace_id": "01bfe33675f44969d5f79b6a179af215",
+    "http_status": 200,
+    "start": {
+      "request_id": "5237c661-7a23-4a1d-8fd6-8159a763a770",
+      "dialog_id": "9f02f742-6df8-4f74-98e9-c91d673dd8bd",
+      "replayed": false,
+      "config": "baseline"
+    },
+    "finish": {
+      "request_id": "5237c661-7a23-4a1d-8fd6-8159a763a770",
+      "status": "completed",
+      "metrics": {
+        "config": "baseline",
+        "model_calls": 3,
+        "retries": 0,
+        "prompt_tokens_reported": 4152,
+        "completion_tokens_reported": 912,
+        "usage_reports": 3,
+        "tools": [
+          {
+            "name": "search_knowledge",
+            "status": "ok"
+          }
+        ],
+        "retrieval_hits": [
+          [
+            {
+              "document_id": "upload_limits",
+              "version": 2,
+              "chunk_id": "upload_limits:v2:0",
+              "score": 0.8747818
+            },
+            {
+              "document_id": "storage_quota",
+              "version": 1,
+              "chunk_id": "storage_quota:v1:0",
+              "score": 0.8635851
+            },
+            {
+              "document_id": "api_limits",
+              "version": 2,
+              "chunk_id": "api_limits:v2:0",
+              "score": 0.8581775
+            }
+          ]
+        ],
+        "memory_ids": [],
+        "selected_chunks": [
+          "upload_limits:v2:0",
+          "storage_quota:v1:0",
+          "api_limits:v2:0"
+        ],
+        "used_citations": [
+          "upload_limits v2"
+        ],
+        "memory_context": [],
+        "model_wait_seconds": 1.3635999493999407e-05,
+        "model_execution_seconds": 13.64917289799996,
+        "ttft_seconds": 13.649803481999697,
+        "elapsed_seconds": 15.538033636999899
+      }
+    },
+    "proposal": null,
+    "answer": "\n\nСогласно документации, лимит одного файла для Team составляет **1024 МиБ (1 ГиБ)**. Это указано в разделе [upload_limits v2]. \n\nДополнительно уточняем:  \n- Лимит включается в проверку перед загрузкой.  \n- Если размер файла превышает лимит, загрузка запрещена, требуется уменьшить размер или изменить тариф.  \n\nДругие данные (например, квота хранилища или API-лимиты) не относятся к этому правилу.",
+    "error": null,
+    "ttft_seconds": 13.663027000031434,
+    "elapsed_seconds": 15.551539500011131
+  },
+  "tools": {
+    "request_id": "b9f11c0a-1f8c-45f7-ad36-34a7ab281ff4",
+    "trace_id": "71ea33ed42f40a7809583a7ef65696df",
+    "http_status": 200,
+    "start": {
+      "request_id": "b9f11c0a-1f8c-45f7-ad36-34a7ab281ff4",
+      "dialog_id": "84953604-1080-4375-919e-638ef93dd537",
+      "replayed": false,
+      "config": "baseline"
+    },
+    "finish": {
+      "request_id": "b9f11c0a-1f8c-45f7-ad36-34a7ab281ff4",
+      "status": "completed",
+      "metrics": {
+        "config": "baseline",
+        "model_calls": 0,
+        "retries": 0,
+        "prompt_tokens_reported": null,
+        "completion_tokens_reported": null,
+        "usage_reports": 0,
+        "tools": [
+          {
+            "name": "get_account",
+            "status": "ok"
+          },
+          {
+            "name": "get_service_status",
+            "status": "ok",
+            "service_id": "auth"
+          }
+        ],
+        "retrieval_hits": [],
+        "memory_ids": [],
+        "selected_chunks": [],
+        "used_citations": [],
+        "memory_context": [],
+        "model_wait_seconds": 0.0,
+        "model_execution_seconds": 0.0,
+        "ttft_seconds": 0.026131642996915616,
+        "elapsed_seconds": 0.02757608799947775
+      }
+    },
+    "proposal": null,
+    "answer": "Вход (us): недоступен. Инцидент INC-23. Сервис входа недоступен; восстановление продолжается.\n",
+    "error": null,
+    "ttft_seconds": 0.04329890001099557,
+    "elapsed_seconds": 0.04483670007903129
+  },
+  "retry": {
+    "request_id": "9230ab03-649f-4904-ad7a-0e9c5990a98b",
+    "trace_id": "e592609a6774980b1089b223bbb56ffd",
+    "http_status": 200,
+    "start": {
+      "request_id": "9230ab03-649f-4904-ad7a-0e9c5990a98b",
+      "dialog_id": "6d03bdce-7915-4a45-a05c-1aaca855534c",
+      "replayed": false,
+      "config": "baseline"
+    },
+    "finish": {
+      "request_id": "9230ab03-649f-4904-ad7a-0e9c5990a98b",
+      "status": "completed",
+      "metrics": {
+        "config": "baseline",
+        "model_calls": 3,
+        "retries": 1,
+        "prompt_tokens_reported": 24,
+        "completion_tokens_reported": 6,
+        "usage_reports": 2,
+        "tools": [],
+        "retrieval_hits": [],
+        "memory_ids": [],
+        "selected_chunks": [],
+        "used_citations": [],
+        "memory_context": [],
+        "model_wait_seconds": 1.4989000192144886e-05,
+        "model_execution_seconds": 0.005743259003793355,
+        "ttft_seconds": 0.23152230699997745,
+        "elapsed_seconds": 0.23333431300125085
+      }
+    },
+    "proposal": null,
+    "answer": "Fixture response.",
+    "error": null,
+    "ttft_seconds": 0.26024820003658533,
+    "elapsed_seconds": 0.2621302999323234
+  },
+  "deadline": {
+    "request_id": "2d4876f0-8ed6-4ce0-a088-33c526fed5d2",
+    "trace_id": "7a8ecb55f91e6e292367ea8e73487477",
+    "http_status": 200,
+    "start": {
+      "request_id": "2d4876f0-8ed6-4ce0-a088-33c526fed5d2",
+      "dialog_id": "a6f34bac-520a-43a8-ba49-5bf6c29ff3f3",
+      "replayed": false,
+      "config": "baseline"
+    },
+    "finish": {
+      "request_id": "2d4876f0-8ed6-4ce0-a088-33c526fed5d2",
+      "status": "error",
+      "code": "budget_exceeded",
+      "message": "Истёк срок выполнения запроса"
+    },
+    "proposal": null,
+    "answer": "",
+    "error": null,
+    "ttft_seconds": null,
+    "elapsed_seconds": 2.0079705000389367
+  }
+}

@@ -1,0 +1,146 @@
+services:
+  vllm:
+    profiles: [local-llm]
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "--max-time", "3", "http://127.0.0.1:8000/v1/models"]
+      interval: 5s
+      timeout: 5s
+      start_period: 5m
+      retries: 48
+    image: vllm/vllm-openai:v0.33.0@sha256:d825baf9ce4b1b6bfc5ecc7b79880c7e6748c65a72d697ce3d47607aafa84c6e
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    ipc: host
+    gpus: all
+    volumes:
+      - hf-cache:/root/.cache/huggingface
+      - model-cache:/root/.cache/vllm
+      - ${MODEL_DIR:-./models/Qwen3-8B-AWQ}:/models/Qwen3-8B-AWQ:ro
+    environment:
+      HF_HUB_OFFLINE: "1"
+    command:
+      - /models/Qwen3-8B-AWQ
+      - --served-model-name
+      - Qwen/Qwen3-8B-AWQ
+      - --max-model-len
+      - "8192"
+      - --max-num-seqs
+      - "1"
+      - --gpu-memory-utilization
+      - "0.85"
+      - --enable-auto-tool-choice
+      - --tool-call-parser
+      - hermes
+
+  qdrant:
+    image: qdrant/qdrant@sha256:688a2aad51c5d5321b475f797ba54d706c712988b80a20d4a56bc70b321f3649
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${QDRANT_HTTP_PORT:-6333}:6333"
+      - "127.0.0.1:${QDRANT_GRPC_PORT:-6334}:6334"
+    volumes:
+      - "qdrant-data:/qdrant/storage"
+    configs:
+      - source: qdrant_config
+        target: /qdrant/config/production.yaml
+    ulimits:
+      nofile:
+        soft: 65535
+        hard: 65535
+
+  postgres:
+    image: postgres:16@sha256:1beaa3084eee2676f20a9cd9928f0bf2c5bf674f8e49f81017912183d377c61c
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./nimbusDeskService/db/init.sql:/docker-entrypoint-initdb.d/001-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  nimbusdesk:
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/openapi.json', timeout=3).close()"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+    build:
+      context: .
+      dockerfile: nimbusDeskService/Dockerfile
+    environment:
+      ANTON_TOKEN: ${ANTON_TOKEN:-}
+      OLGA_TOKEN: ${OLGA_TOKEN:-}
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8001:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  agent:
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/openapi.json', timeout=3).close()"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+    build:
+      context: .
+      dockerfile: nimbusDeskService/Dockerfile
+    command:
+      - python
+      - -m
+      - uvicorn
+      - nimbusDeskService.agent.api:app
+      - --host
+      - "0.0.0.0"
+      - --port
+      - "8000"
+    ports:
+      - "127.0.0.1:8002:8000"
+    environment:
+      NIMBUSDESK_URL: "http://nimbusdesk:8000"
+      DATABASE_URL: ${DATABASE_URL:?DATABASE_URL is required in .env}
+      MODEL_URL: ${CONTAINER_MODEL_URL:-http://vllm:8000/v1}
+      MODEL_NAME: ${MODEL_NAME:-Qwen/Qwen3-8B-AWQ}
+      QDRANT_URL: "http://qdrant:6333"
+      CHAT_DEADLINE_SECONDS: ${CHAT_DEADLINE_SECONDS:-90}
+      CHAT_MAX_PARALLEL: ${CHAT_MAX_PARALLEL:-4}
+      MODEL_MAX_PARALLEL: ${MODEL_MAX_PARALLEL:-1}
+      AGENT_CONFIG: ${CONFIG:-baseline}
+      FASTEMBED_CACHE_PATH: "/tmp/fastembed"
+      OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: "http://jaeger:4318/v1/traces"
+    depends_on:
+      - nimbusdesk
+      - qdrant
+    volumes:
+      - embedding-cache:/tmp/fastembed
+
+
+  jaeger:
+    image: cr.jaegertracing.io/jaegertracing/jaeger:2.23.0@sha256:3823829974ccfc2485d2e48b165579091f32295022ae80ca49704e2f4834116e
+    ports:
+      - "127.0.0.1:16686:16686"
+
+volumes:
+  hf-cache:
+  model-cache:
+  postgres-data:
+  qdrant-data:
+  embedding-cache:
+
+
+configs:
+  qdrant_config:
+    content: |
+      log_level: INFO

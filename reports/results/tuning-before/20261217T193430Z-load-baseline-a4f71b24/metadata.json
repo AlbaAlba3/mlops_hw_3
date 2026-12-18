@@ -1,0 +1,22 @@
+{
+  "config": "baseline",
+  "model": "Qwen/Qwen3-8B-AWQ",
+  "mode": "load",
+  "cases": "data/cases_eval.jsonl",
+  "limit": 3,
+  "case_id": [],
+  "attempts": 2,
+  "levels": "8",
+  "requests": 8,
+  "hashes": {
+    "data\\cases_eval.jsonl": "2b7a99422a0fedee99c6735a83d353f94f6248046f63e2876c80192b9c6ab06d",
+    "data\\cases_of_me.jsonl": "accdc477338085935e0e0047e82196d0045edbf03ebb9bfd5fff3859b81459c4",
+    "data\\knowledge.jsonl": "93cc92b97059436f7b93ae801407b816ed42e13dcf5f752eb748ee3b31043d48",
+    "nimbusDeskService\\agent\\engine.py": "320e49537043c56b3a1309537cd4754a01667fd874304d9111e2e62970e20a5b",
+    "nimbusDeskService\\agent\\runtime.py": "8c0cfb8268b69b809861e1077a01ed45c9fbf6323b35321020a60a9e09eb9de9",
+    "nimbusDeskService\\instruments\\tool_schema.py": "67cef94f730bd5a1d263d36536c4f50d0fa36d81a18b7fd936dcbc5107d7ef9c",
+    "nimbusDeskService\\instruments\\knowledge_config.py": "580a1efbcd1a282ed93e8dbdbc4fbb7ff99c6462f5f8b428c383b57c8a915cdf",
+    "nimbusDeskService\\instruments\\search_knowledge.py": "8e42aa9c570f23f2e47df053ee72728232f527f278ce0f8c15581b3ccd50fd79"
+  },
+  "random_seed": null
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "concurrency": 8,
+    "requests": 8,
+    "success_rate": 0.5,
+    "requests_per_second": 0.13676355826264447,
+    "ttft_samples": 4,
+    "ttft_p50": 48.50516579998657,
+    "ttft_p95": 56.81586559995776,
+    "elapsed_p50": 0.03539840003941208,
+    "elapsed_p95": 58.493943899986334,
+    "http_429": 4,
+    "rejection_p95": 0.03539840003941208,
+    "model_wait_p95": 46.40390927300001,
+    "model_execution_p95": 20.001846427999965,
+    "model_calls": 13,
+    "retries": 0,
+    "prompt_tokens_reported": 19196,
+    "completion_tokens_reported": 3834,
+    "calls_with_token_usage": 13
+  }
+]

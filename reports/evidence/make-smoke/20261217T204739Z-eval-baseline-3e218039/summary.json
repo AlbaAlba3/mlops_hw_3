@@ -1,0 +1,15 @@
+{
+  "1": {
+    "scenarios": 1,
+    "automatic_pass": 1,
+    "retrieval_hit_numerator": 1,
+    "retrieval_hit_denominator": 1,
+    "k_per_search": 3,
+    "retrieval_access_or_version_errors": 0,
+    "model_calls": 4,
+    "retries": 0,
+    "prompt_tokens_reported": 7664,
+    "completion_tokens_reported": 2107,
+    "calls_with_token_usage": 4
+  }
+}

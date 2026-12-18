@@ -1,0 +1,6 @@
+services:
+  postgres:
+    environment:
+      PGDATA: /var/lib/postgresql/fresh-data/pgdata
+    tmpfs:
+      - /var/lib/postgresql/fresh-data
